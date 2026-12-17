@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.1/PDF2Word_WebPatch.zip",
-  "sha256": "19ba32a139e99baf7c714235be19cf55e0aa883131176ce7b0562e94a4db5301",
+  "version": "1.0.2",
+  "download_url": "PDF2Word_WebPatch.zip",
+  "sha256": "bf79c3693baa4fa0e1b5d0982cf6f5d6acc501cf774607b563a3dd50c10e8e26",
   "size_mb": 1.53,
-  "published_at": "2026-12-17T13:56:46Z",
-  "notes": "Ban cap nhat Desktop + Web v1.0.1 (an ma nguon .py, chi dong goi bytecode .pyc)"
+  "published_at": "2026-12-17T14:09:17Z",
+  "notes": "Cập nhật PDF2Word MathType Studio lên phiên bản v1.0.2."
 }

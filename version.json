@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "download_url": "PDF2Word_WebPatch.zip",
-  "sha256": "fc9f3e7d2467983552e78d98f04093ba3ecab3d6be7f3545891a0f8ec0e7f93f",
-  "size_mb": 1.41,
-  "published_at": "2026-12-17T09:09:52Z",
-  "notes": "v1.0.0"
+  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.0/PDF2Word_WebPatch.zip",
+  "sha256": "629f9542ed2ee20ed6e9b3ccb04ea1393a8a2369b2ac37550da98b770e6f002c",
+  "size_mb": 1.42,
+  "published_at": "2026-12-17T12:53:20Z",
+  "notes": "Cap nhat PDF2Word MathType Studio v1.0.0 (Web App Patch)."
 }

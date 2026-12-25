@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.4/PDF2Word_WebPatch.zip",
-  "sha256": "d8d387d182b01f164e3b83b1f08a8b2ecf1985eac80515929db744007cb188cc",
+  "version": "1.0.5",
+  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.5/PDF2Word_WebPatch.zip",
+  "sha256": "8c79ff093e4e0ac502de76e3f2967b339c953ae883db58426cdbc15448d8467b",
   "size_mb": 1.81,
-  "published_at": "2026-12-25T13:59:58Z",
-  "notes": "Toi uu toc do nhan dien PDF 2D da luong (nhanh hon ro ret) + Nhan dien chinh xac cong thuc anh Inline (Azota/MathType co vien trang) khong bi cat thanh [HINH] + Chinh xac can thuc, phan so va khoang cach chu."
+  "published_at": "2026-12-25T14:38:34Z",
+  "notes": "Sua dung thu tu nhan dien tu Trang 1 -> Trang cuoi + Can muc chuan xac cong thuc anh (khong nhay dong) + Tu dong nhan dien PDF lai che manh anh/OCR (Azota) sang OCR sach + Chong loi dong goi Word OLE."
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.5/PDF2Word_WebPatch.zip",
-  "sha256": "8c79ff093e4e0ac502de76e3f2967b339c953ae883db58426cdbc15448d8467b",
+  "version": "1.0.6",
+  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.6/PDF2Word_WebPatch.zip",
+  "sha256": "51f9b8ebb903b590455ecb231e971b0263183e4dba676491f69cf3d8ca825c1e",
   "size_mb": 1.81,
-  "published_at": "2026-12-25T14:38:34Z",
-  "notes": "Sua dung thu tu nhan dien tu Trang 1 -> Trang cuoi + Can muc chuan xac cong thuc anh (khong nhay dong) + Tu dong nhan dien PDF lai che manh anh/OCR (Azota) sang OCR sach + Chong loi dong goi Word OLE."
+  "published_at": "2026-12-25T17:08:14Z",
+  "notes": "Release v1.0.6: chuan hoa cong thuc MathType OLE (\\vec, do, tich phan, \\smallsetminus, \\mathsf, \\{...\\}), can kich co dong bo Times New Roman 13pt, gom nhan hinh ve & bo cuc 2 cot, loc nhieu anh chup"
 }

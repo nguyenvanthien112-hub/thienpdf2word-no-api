@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.0/PDF2Word_WebPatch.zip",
-  "sha256": "df14e0d7c22c5713c1b5355b5398879d25552134b9604f7908bb052ebe6b12b1",
-  "size_mb": 1.42,
-  "published_at": "2026-12-17T15:05:20Z",
-  "notes": "Cap nhat PDF2Word MathType Studio v1.0.0 (Web App Patch)."
+  "version": "1.0.3",
+  "download_url": "https://github.com/nguyenvanthien112-hub/thienpdf2word-no-api/releases/download/v1.0.3/PDF2Word_WebPatch.zip",
+  "sha256": "8cf261a5a11dbf3d34cbd46bfb58764f225168599900285a3ac5f9315f3e7c92",
+  "size_mb": 1.8,
+  "published_at": "2026-12-25T13:10:18Z",
+  "notes": "Cap nhat PDF2Word MathType Studio v1.0.3: bo cai Desktop .EXE 1-Click, bang bieu & MathType OLE chuan xac."
 }
